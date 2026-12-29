@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "tours": "Circuits à Machhad",
+    "visa": "Visa iranien",
+    "partner": "Partenaires",
+    "about": "À propos",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "quote": "Demander un devis",
+    "quick": "Devis",
+    "language": "Langue",
+    "menu": "Menu",
+    "skip": "Aller au contenu"
+  },
+  "hero": {
+    "slogan": "Plus près de soi",
+    "title": "Pèlerinages à Machhad",
+    "description": "Voyages privés et en groupe à Machhad, avec des visites culturelles dans le Khorassan Razavi",
+    "action": "Demander un itinéraire et un devis",
+    "prev": "Photo précédente",
+    "next": "Photo suivante",
+    "place": "Sanctuaire de l’imam Reza, Machhad"
+  },
+  "photos": {
+    "shrine": "Dôme doré et mosaïques du sanctuaire de l’imam Reza à Machhad",
+    "courtyard": "Cour du sanctuaire à la tombée de la nuit",
+    "tiles": "Motifs géométriques au plafond de la galerie"
+  },
+  "travelTitle": "Comment se rendre à Machhad ?",
+  "travelText": "Comparez les options selon votre point de départ et votre itinéraire.",
+  "origin": "Précisez si vous souhaitez être accompagné dès le départ, à votre entrée en Iran ou à votre arrivée à Machhad. Nous confirmerons le point de départ possible.",
+  "travel": {
+    "road": {
+      "title": "Par la route",
+      "description": "Étudiez avec nous les trajets routiers vers Machhad depuis votre lieu de départ.",
+      "alt": "Route sinueuse dans les collines du Khorassan Razavi",
+      "action": "Voyager par la route"
+    },
+    "air": {
+      "title": "En avion",
+      "description": "Renseignez-vous sur les vols et préparez votre arrivée à Machhad.",
+      "alt": "Avion de ligne en vol",
+      "action": "Voyager en avion"
+    },
+    "rail": {
+      "title": "En train",
+      "description": "Découvrez les liaisons ferroviaires vers Machhad selon les disponibilités.",
+      "alt": "Train de voyageurs sur le viaduc de Veresk",
+      "action": "Voyager en train"
+    }
+  },
+  "discover": "Découvrez le Khorassan Razavi",
+  "optional": "Visites à ajouter en option",
+  "visits": {
+    "tus": {
+      "title": "Tous et Ferdowsi",
+      "description": "Visitez le mausolée de Ferdowsi et découvrez l’héritage littéraire de l’ancienne ville de Tous.",
+      "alt": "Mausolée de Ferdowsi à Tous"
+    },
+    "ney": {
+      "title": "Neyshabur",
+      "description": "Parcourez les jardins du mausolée d’Omar Khayyam, entre histoire et poésie.",
+      "alt": "Mausolée d’Omar Khayyam parmi les arbres"
+    },
+    "shandiz": {
+      "title": "Torqabeh et Shandiz",
+      "description": "Envisagez une excursion dans les collines près de Machhad, sous réserve de confirmation.",
+      "alt": "Feuilles d’automne au bord de l’eau à Shandiz"
+    }
+  },
+  "choose": "Quel circuit à Machhad choisir ?",
+  "types": {
+    "private": {
+      "title": "Circuits privés et individuels",
+      "description": "Des itinéraires souples pour les voyageurs seuls, les familles et les petits groupes.",
+      "action": "Découvrir les circuits privés",
+      "alt": "Une pèlerine face au dôme doré"
+    },
+    "group": {
+      "title": "Circuits en groupe",
+      "description": "Organisez un pèlerinage en famille, avec votre communauté ou votre agence.",
+      "action": "Demande pour un groupe",
+      "alt": "Visiteurs dans la cour du sanctuaire"
+    }
+  },
+  "visa": "Guide du visa pour l’Iran",
+  "visaText": "Avant de partir, consultez les dernières indications officielles pour les visiteurs étrangers.",
+  "visaAction": "Consulter le guide",
+  "about": "À propos de Parsa",
+  "intro": "Parsa Iran Tours associe les pèlerinages au sanctuaire de l’imam Reza à Machhad à la découverte du patrimoine du Khorassan Razavi.",
+  "partner": "Devenir partenaire de Parsa",
+  "partnerText": "Nous aidons les agences internationales à préparer des séjours adaptés aux besoins des pèlerins.",
+  "proposal": "Proposer un partenariat",
+  "team": "Parlez à notre équipe",
+  "teamText": "Posez vos questions sur les itinéraires, les groupes et les tarifs.",
+  "offline": "Les coordonnées sont en cours de vérification.",
+  "preview": "Cette page est en préparation. Les demandes en ligne ne sont pas encore disponibles.",
+  "close": "Fermer",
+  "explore": "Explorer",
+  "info": "Infos pratiques",
+  "follow": "Suivez-nous",
+  "languages": "Langues",
+  "office": "Adresse du bureau",
+  "phone": "Téléphone",
+  "email": "E-mail",
+  "whatsapp": "WhatsApp",
+  "telegram": "Telegram",
+  "bale": "Bale",
+  "credits": "Crédits photo",
+  "changes": "Images redimensionnées ou recadrées pour l’affichage.",
+  "inquiry": {
+    "tour": "Type de circuit",
+    "tourHint": "Choisir un circuit",
+    "method": "Transport",
+    "methodHint": "Mode de transport",
+    "visit": "Visite culturelle",
+    "visitHint": "Facultative",
+    "summary": "Vos préférences",
+    "edit": "Modifier mes choix"
+  }
+}

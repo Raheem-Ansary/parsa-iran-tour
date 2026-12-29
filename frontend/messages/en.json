@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "home": "Home",
+    "tours": "Mashhad Tours",
+    "visa": "Iran Visa",
+    "partner": "Agency Partnerships",
+    "about": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "quote": "Request a Quote",
+    "quick": "Get a Quote",
+    "language": "Language",
+    "menu": "Menu",
+    "skip": "Skip to content"
+  },
+  "hero": {
+    "slogan": "Closer to Yourself",
+    "title": "Pilgrimage Tours to Mashhad",
+    "description": "Private and group journeys to Mashhad, with cultural visits across Razavi Khorasan",
+    "action": "Request an Itinerary & Quote",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "place": "Imam Reza Shrine, Mashhad"
+  },
+  "photos": {
+    "shrine": "Golden dome and tilework of the Imam Reza Shrine in Mashhad",
+    "courtyard": "The courtyard of the shrine in the evening",
+    "tiles": "Intricate geometric tilework on the ceiling of the shrine gallery"
+  },
+  "travelTitle": "How to Travel to Mashhad",
+  "travelText": "Compare travel options for your starting point and itinerary.",
+  "origin": "Tell us whether you need support from home, on arrival in Iran or once you reach Mashhad. We’ll confirm where your services can begin.",
+  "travel": {
+    "road": {
+      "title": "By Road",
+      "description": "Discuss an overland journey to Mashhad from your starting point.",
+      "alt": "A winding road in the hills of Razavi Khorasan",
+      "action": "Explore road travel"
+    },
+    "air": {
+      "title": "By Air",
+      "description": "Ask about flight options and how to plan your arrival in Mashhad.",
+      "alt": "Passenger aircraft in flight",
+      "action": "Explore air travel"
+    },
+    "rail": {
+      "title": "By Rail",
+      "description": "Explore train routes to Mashhad where services are available.",
+      "alt": "A passenger train crossing Iran’s Veresk viaduct",
+      "action": "Explore rail travel"
+    }
+  },
+  "discover": "Discover Razavi Khorasan",
+  "optional": "Optional itinerary additions",
+  "visits": {
+    "tus": {
+      "title": "Tus & Ferdowsi",
+      "description": "Visit Ferdowsi’s mausoleum and trace the literary heritage of historic Tus.",
+      "alt": "Ferdowsi’s stone mausoleum in Tus"
+    },
+    "ney": {
+      "title": "Neyshabur",
+      "description": "Explore the city’s poetry and history among the gardens of Omar Khayyam’s mausoleum.",
+      "alt": "Omar Khayyam’s mausoleum among the trees"
+    },
+    "shandiz": {
+      "title": "Torqabeh & Shandiz",
+      "description": "Ask about a countryside outing in the foothills near Mashhad, subject to confirmation.",
+      "alt": "Autumn leaves beside water in Shandiz"
+    }
+  },
+  "choose": "Find the Right Mashhad Tour",
+  "types": {
+    "private": {
+      "title": "Private & Individual Tours",
+      "description": "A flexible itinerary for solo travelers, families and small parties.",
+      "action": "Explore private tours",
+      "alt": "A pilgrim facing the golden dome"
+    },
+    "group": {
+      "title": "Group Tours",
+      "description": "Plan a shared pilgrimage for your family, community or travel agency.",
+      "action": "Enquire for a group",
+      "alt": "Visitors walking across the shrine courtyard"
+    }
+  },
+  "visa": "Iran Visa Guide",
+  "visaText": "International visitors should check the latest official guidance before traveling.",
+  "visaAction": "View Visa Guide",
+  "about": "About Parsa",
+  "intro": "Parsa Iran Tours brings together pilgrimage to the Imam Reza Shrine in Mashhad and the cultural heritage of Razavi Khorasan.",
+  "partner": "Partner with Parsa",
+  "partnerText": "We work with international travel agencies to plan journeys around the needs of their pilgrims.",
+  "proposal": "Propose a Partnership",
+  "team": "Talk to Our Team",
+  "teamText": "Ask about itineraries, group travel and prices.",
+  "offline": "Contact channels are awaiting verification.",
+  "preview": "This page is being prepared. Online requests are not available yet.",
+  "close": "Close",
+  "explore": "Explore",
+  "info": "Travel Information",
+  "follow": "Follow Us",
+  "languages": "Languages",
+  "office": "Office address",
+  "phone": "Telephone",
+  "email": "Email",
+  "whatsapp": "WhatsApp",
+  "telegram": "Telegram",
+  "bale": "Bale",
+  "credits": "Photo credits",
+  "changes": "Images resized or cropped for display.",
+  "inquiry": {
+    "tour": "Tour type",
+    "tourHint": "Choose a tour",
+    "method": "Travel method",
+    "methodHint": "Choose a method",
+    "visit": "Cultural visit",
+    "visitHint": "Optional",
+    "summary": "Your preferences",
+    "edit": "Edit preferences"
+  }
+}

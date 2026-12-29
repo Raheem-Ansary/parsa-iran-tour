@@ -1,0 +1,52 @@
+// Home 10 breakpoints, with the brand colors from the Parsa brief.
+$sm: 576px;
+$md: 768px;
+$lg: 992px;
+$xl: 1200px;
+$ease: cubic-bezier(0.165, 0.84, 0.44, 1);
+:root {
+  --teal: #103d3f;
+  --link: #115e5d;
+  --gold: #dbb563;
+  --accent: #c6a15b;
+  --ivory: #faf7f0;
+  --sand: #ede5d6;
+  --turquoise: #d9ebe7;
+  --ink: #222b2b;
+  --muted: #526261;
+  --paper: #fffdf7;
+  --body: "Inter Variable", sans-serif;
+  --display: "Playfair Display Variable", Georgia, serif;
+  --unit: 4px;
+  --radius: 6px;
+  --shadow: 0 12px 36px #15333214;
+  --section: clamp(54px, 5.3vw, 92px);
+  --container: min(87.5%, 1500px);
+  --gutter: clamp(18px, 2.1vw, 30px);
+  --header: clamp(84px, 6.5vw, 98px);
+  --transition: 0.24s;
+  --landscape: 2.04;
+  --portrait: 1.03;
+}
+:lang(fa):root {
+  --display: "Vazirmatn Variable", sans-serif;
+  --body: var(--display);
+}
+:lang(ar):root {
+  --display: "IBM Plex Sans Arabic", sans-serif;
+  --body: var(--display);
+}
+@media (max-width: 1199px) {
+  :root {
+    --container: 91%;
+    --header: 78px;
+  }
+}
+@media (max-width: 767px) {
+  :root {
+    --header: 70px;
+    --container: 90%;
+    --section: 44px;
+    --portrait: 1.3;
+  }
+}

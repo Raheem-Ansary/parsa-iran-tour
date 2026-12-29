@@ -1,0 +1,23 @@
+name: parsa-demo
+services:
+  demo:
+    image: parsa-iran-tours-demo:${PARSA_DEMO_TAG:?Use the packaged compose.yaml or set PARSA_DEMO_TAG}
+    platform: linux/amd64
+    pull_policy: never
+    restart: unless-stopped
+    init: true
+    read_only: true
+    security_opt:
+      - no-new-privileges=true
+    cap_drop:
+      - ALL
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,noexec,size=32m,mode=1777
+      - /app/.next/cache:rw,nosuid,nodev,noexec,size=128m,uid=1000,gid=1000,mode=0750
+    ports:
+      - "127.0.0.1:${DEMO_PORT:-3100}:3000"
+    logging:
+      driver: local
+      options:
+        max-size: "5m"
+        max-file: "3"

@@ -1,0 +1,25 @@
+[Unit]
+Description=Parsa private homepage preview
+After=network.target
+
+[Service]
+Type=simple
+User=parsa-preview
+Group=parsa-preview
+WorkingDirectory=/srv/parsa-preview/current
+Environment=NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 HOSTNAME=127.0.0.1 PORT=3100
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/srv/parsa-preview/current/.next/cache
+CapabilityBoundingSet=
+RestrictSUIDSGID=true
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target
